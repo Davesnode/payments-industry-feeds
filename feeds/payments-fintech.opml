@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Payments Industry Feeds - Payments &amp; Fintech</title>
+    <ownerName>Davesnode</ownerName>
+    <docs>https://github.com/Davesnode/payments-industry-feeds</docs>
+  </head>
+  <body>
+    <outline type="rss" text="Finextra" title="Finextra" xmlUrl="https://www.finextra.com/rss/headlines.aspx" htmlUrl="https://www.finextra.com/" description="Global fintech, banking technology and payments headlines." />
+    <outline type="rss" text="Finovate" title="Finovate" xmlUrl="https://finovate.com/feed/" htmlUrl="https://finovate.com/" description="Fintech product launches, funding and partnership roundups." />
+    <outline type="rss" text="Payments Dive" title="Payments Dive" xmlUrl="https://www.paymentsdive.com/feeds/news/" htmlUrl="https://www.paymentsdive.com/" description="US payments news: cards, networks, processors and regulation." />
+    <outline type="rss" text="Tearsheet" title="Tearsheet" xmlUrl="https://tearsheet.co/feed/" htmlUrl="https://tearsheet.co/" description="Analysis of digital banking, fintech and financial services strategy." />
+    <outline type="rss" text="Stripe Blog" title="Stripe Blog" xmlUrl="https://stripe.com/blog/feed.rss" htmlUrl="https://stripe.com/blog" description="Stripe product updates and payments infrastructure announcements." />
+  </body>
+</opml>

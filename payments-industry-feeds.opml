@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Payments Industry Feeds (all)</title>
+    <ownerName>Davesnode</ownerName>
+    <docs>https://github.com/Davesnode/payments-industry-feeds</docs>
+  </head>
+  <body>
+    <outline text="ATM &amp; Kiosk" title="ATM &amp; Kiosk">
+      <outline type="rss" text="ATM Marketplace" title="ATM Marketplace" xmlUrl="https://www.atmmarketplace.com/rss/" htmlUrl="https://www.atmmarketplace.com/" description="ATM operators, hardware, networks and cash access news." />
+      <outline type="rss" text="Kiosk Marketplace" title="Kiosk Marketplace" xmlUrl="https://www.kioskmarketplace.com/rss/" htmlUrl="https://www.kioskmarketplace.com/" description="Self-service kiosk makers, deployments and self-checkout news." />
+      <outline type="rss" text="Cash Essentials" title="Cash Essentials" xmlUrl="https://cashessentials.org/feed/" htmlUrl="https://cashessentials.org/" description="Research and commentary on cash use and access worldwide." />
+      <outline type="rss" text="Vending Times" title="Vending Times" xmlUrl="https://www.vendingtimes.com/rss/" htmlUrl="https://www.vendingtimes.com/" description="Vending, micro-market and unattended retail industry news." />
+    </outline>
+    <outline text="Payments &amp; Fintech" title="Payments &amp; Fintech">
+      <outline type="rss" text="Finextra" title="Finextra" xmlUrl="https://www.finextra.com/rss/headlines.aspx" htmlUrl="https://www.finextra.com/" description="Global fintech, banking technology and payments headlines." />
+      <outline type="rss" text="Finovate" title="Finovate" xmlUrl="https://finovate.com/feed/" htmlUrl="https://finovate.com/" description="Fintech product launches, funding and partnership roundups." />
+      <outline type="rss" text="Payments Dive" title="Payments Dive" xmlUrl="https://www.paymentsdive.com/feeds/news/" htmlUrl="https://www.paymentsdive.com/" description="US payments news: cards, networks, processors and regulation." />
+      <outline type="rss" text="Tearsheet" title="Tearsheet" xmlUrl="https://tearsheet.co/feed/" htmlUrl="https://tearsheet.co/" description="Analysis of digital banking, fintech and financial services strategy." />
+      <outline type="rss" text="Stripe Blog" title="Stripe Blog" xmlUrl="https://stripe.com/blog/feed.rss" htmlUrl="https://stripe.com/blog" description="Stripe product updates and payments infrastructure announcements." />
+    </outline>
+    <outline text="Banking, Compliance &amp; Fraud" title="Banking, Compliance &amp; Fraud">
+      <outline type="rss" text="ABA Banking Journal" title="ABA Banking Journal" xmlUrl="https://bankingjournal.aba.com/feed/" htmlUrl="https://bankingjournal.aba.com/" description="American Bankers Association news on banking policy and operations." />
+      <outline type="rss" text="Banking Dive" title="Banking Dive" xmlUrl="https://www.bankingdive.com/feeds/news/" htmlUrl="https://www.bankingdive.com/" description="US banking deals, charters, regulation and bank technology." />
+      <outline type="rss" text="Federal Reserve Press Releases" title="Federal Reserve Press Releases" xmlUrl="https://www.federalreserve.gov/feeds/press_all.xml" htmlUrl="https://www.federalreserve.gov/newsevents/pressreleases.htm" description="Official Federal Reserve Board announcements, enforcement actions and policy." />
+      <outline type="rss" text="OCC News Releases" title="OCC News Releases" xmlUrl="https://www.occ.gov/rss/occ_news.xml" htmlUrl="https://www.occ.gov/news-events/newsroom/" description="National bank regulator's charters, enforcement actions and guidance." />
+      <outline type="rss" text="CFPB Newsroom" title="CFPB Newsroom" xmlUrl="https://www.consumerfinance.gov/about-us/newsroom/feed/" htmlUrl="https://www.consumerfinance.gov/about-us/newsroom/" description="Consumer finance regulator's rules, enforcement and reports." />
+      <outline type="rss" text="Krebs on Security" title="Krebs on Security" xmlUrl="https://krebsonsecurity.com/feed/" htmlUrl="https://krebsonsecurity.com/" description="Investigative reporting on cybercrime, fraud schemes and breaches." />
+    </outline>
+    <outline text="FX &amp; Airports" title="FX &amp; Airports">
+      <outline type="rss" text="FXC Intelligence" title="FXC Intelligence" xmlUrl="https://www.fxcintel.com/feed" htmlUrl="https://www.fxcintel.com/" description="Cross-border payments and remittance market data and analysis." />
+      <outline type="rss" text="Moodie Davitt Report" title="Moodie Davitt Report" xmlUrl="https://moodiedavittreport.com/feed/" htmlUrl="https://moodiedavittreport.com/" description="Airport retail, duty-free and travel concessions news." />
+      <outline type="rss" text="Airport World" title="Airport World" xmlUrl="https://airport-world.com/feed/" htmlUrl="https://airport-world.com/" description="Global airport operations, development and passenger experience news." />
+      <outline type="rss" text="Airports Council International - North America" title="Airports Council International - North America" xmlUrl="https://airportscouncil.org/feed/" htmlUrl="https://airportscouncil.org/" description="North American airport trade group's policy updates and statements." />
+      <outline type="rss" text="Airport Improvement" title="Airport Improvement" xmlUrl="https://airportimprovement.com/feed/" htmlUrl="https://airportimprovement.com/" description="Airport construction, infrastructure and terminal project coverage." />
+      <outline type="rss" text="Future Travel Experience" title="Future Travel Experience" xmlUrl="https://www.futuretravelexperience.com/feed/" htmlUrl="https://www.futuretravelexperience.com/" description="Passenger technology at airports and airlines, including self-service and biometrics." />
+      <outline type="rss" text="Passenger Terminal Today" title="Passenger Terminal Today" xmlUrl="https://www.passengerterminaltoday.com/feed" htmlUrl="https://www.passengerterminaltoday.com/" description="Terminal design, operations and passenger processing technology news." />
+    </outline>
+    <outline text="Retail &amp; Restaurant Tech" title="Retail &amp; Restaurant Tech">
+      <outline type="rss" text="Retail Customer Experience" title="Retail Customer Experience" xmlUrl="https://www.retailcustomerexperience.com/rss/" htmlUrl="https://www.retailcustomerexperience.com/" description="In-store retail technology, self-checkout and customer experience news." />
+      <outline type="rss" text="Fast Casual" title="Fast Casual" xmlUrl="https://www.fastcasual.com/rss/" htmlUrl="https://www.fastcasual.com/" description="Restaurant ordering, POS technology and fast-casual brand news." />
+    </outline>
+    <outline text="Crypto &amp; Stablecoins" title="Crypto &amp; Stablecoins">
+      <outline type="rss" text="The Block" title="The Block" xmlUrl="https://www.theblock.co/rss.xml" htmlUrl="https://www.theblock.co/" description="Crypto industry news, regulation, markets and digital asset infrastructure." />
+      <outline type="rss" text="Cointelegraph" title="Cointelegraph" xmlUrl="https://cointelegraph.com/rss" htmlUrl="https://cointelegraph.com/" description="Broad crypto and blockchain news with regulatory coverage." />
+      <outline type="rss" text="crypto.news" title="crypto.news" xmlUrl="https://crypto.news/feed/" htmlUrl="https://crypto.news/" description="High-volume crypto news on exchanges, stablecoins and policy." />
+      <outline type="rss" text="CryptoSlate" title="CryptoSlate" xmlUrl="https://cryptoslate.com/feed/" htmlUrl="https://cryptoslate.com/" description="Crypto news and analysis on markets, protocols and regulation." />
+    </outline>
+  </body>
+</opml>

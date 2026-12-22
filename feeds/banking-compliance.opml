@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Payments Industry Feeds - Banking, Compliance &amp; Fraud</title>
+    <ownerName>Davesnode</ownerName>
+    <docs>https://github.com/Davesnode/payments-industry-feeds</docs>
+  </head>
+  <body>
+    <outline type="rss" text="ABA Banking Journal" title="ABA Banking Journal" xmlUrl="https://bankingjournal.aba.com/feed/" htmlUrl="https://bankingjournal.aba.com/" description="American Bankers Association news on banking policy and operations." />
+    <outline type="rss" text="Banking Dive" title="Banking Dive" xmlUrl="https://www.bankingdive.com/feeds/news/" htmlUrl="https://www.bankingdive.com/" description="US banking deals, charters, regulation and bank technology." />
+    <outline type="rss" text="Federal Reserve Press Releases" title="Federal Reserve Press Releases" xmlUrl="https://www.federalreserve.gov/feeds/press_all.xml" htmlUrl="https://www.federalreserve.gov/newsevents/pressreleases.htm" description="Official Federal Reserve Board announcements, enforcement actions and policy." />
+    <outline type="rss" text="OCC News Releases" title="OCC News Releases" xmlUrl="https://www.occ.gov/rss/occ_news.xml" htmlUrl="https://www.occ.gov/news-events/newsroom/" description="National bank regulator's charters, enforcement actions and guidance." />
+    <outline type="rss" text="CFPB Newsroom" title="CFPB Newsroom" xmlUrl="https://www.consumerfinance.gov/about-us/newsroom/feed/" htmlUrl="https://www.consumerfinance.gov/about-us/newsroom/" description="Consumer finance regulator's rules, enforcement and reports." />
+    <outline type="rss" text="Krebs on Security" title="Krebs on Security" xmlUrl="https://krebsonsecurity.com/feed/" htmlUrl="https://krebsonsecurity.com/" description="Investigative reporting on cybercrime, fraud schemes and breaches." />
+  </body>
+</opml>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Payments Industry Feeds - ATM &amp; Kiosk</title>
+    <ownerName>Davesnode</ownerName>
+    <docs>https://github.com/Davesnode/payments-industry-feeds</docs>
+  </head>
+  <body>
+    <outline type="rss" text="ATM Marketplace" title="ATM Marketplace" xmlUrl="https://www.atmmarketplace.com/rss/" htmlUrl="https://www.atmmarketplace.com/" description="ATM operators, hardware, networks and cash access news." />
+    <outline type="rss" text="Kiosk Marketplace" title="Kiosk Marketplace" xmlUrl="https://www.kioskmarketplace.com/rss/" htmlUrl="https://www.kioskmarketplace.com/" description="Self-service kiosk makers, deployments and self-checkout news." />
+    <outline type="rss" text="Cash Essentials" title="Cash Essentials" xmlUrl="https://cashessentials.org/feed/" htmlUrl="https://cashessentials.org/" description="Research and commentary on cash use and access worldwide." />
+    <outline type="rss" text="Vending Times" title="Vending Times" xmlUrl="https://www.vendingtimes.com/rss/" htmlUrl="https://www.vendingtimes.com/" description="Vending, micro-market and unattended retail industry news." />
+  </body>
+</opml>

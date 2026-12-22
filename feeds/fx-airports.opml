@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Payments Industry Feeds - FX &amp; Airports</title>
+    <ownerName>Davesnode</ownerName>
+    <docs>https://github.com/Davesnode/payments-industry-feeds</docs>
+  </head>
+  <body>
+    <outline type="rss" text="FXC Intelligence" title="FXC Intelligence" xmlUrl="https://www.fxcintel.com/feed" htmlUrl="https://www.fxcintel.com/" description="Cross-border payments and remittance market data and analysis." />
+    <outline type="rss" text="Moodie Davitt Report" title="Moodie Davitt Report" xmlUrl="https://moodiedavittreport.com/feed/" htmlUrl="https://moodiedavittreport.com/" description="Airport retail, duty-free and travel concessions news." />
+    <outline type="rss" text="Airport World" title="Airport World" xmlUrl="https://airport-world.com/feed/" htmlUrl="https://airport-world.com/" description="Global airport operations, development and passenger experience news." />
+    <outline type="rss" text="Airports Council International - North America" title="Airports Council International - North America" xmlUrl="https://airportscouncil.org/feed/" htmlUrl="https://airportscouncil.org/" description="North American airport trade group's policy updates and statements." />
+    <outline type="rss" text="Airport Improvement" title="Airport Improvement" xmlUrl="https://airportimprovement.com/feed/" htmlUrl="https://airportimprovement.com/" description="Airport construction, infrastructure and terminal project coverage." />
+    <outline type="rss" text="Future Travel Experience" title="Future Travel Experience" xmlUrl="https://www.futuretravelexperience.com/feed/" htmlUrl="https://www.futuretravelexperience.com/" description="Passenger technology at airports and airlines, including self-service and biometrics." />
+    <outline type="rss" text="Passenger Terminal Today" title="Passenger Terminal Today" xmlUrl="https://www.passengerterminaltoday.com/feed" htmlUrl="https://www.passengerterminaltoday.com/" description="Terminal design, operations and passenger processing technology news." />
+  </body>
+</opml>

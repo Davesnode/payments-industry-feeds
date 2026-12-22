@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Payments Industry Feeds - Retail &amp; Restaurant Tech</title>
+    <ownerName>Davesnode</ownerName>
+    <docs>https://github.com/Davesnode/payments-industry-feeds</docs>
+  </head>
+  <body>
+    <outline type="rss" text="Retail Customer Experience" title="Retail Customer Experience" xmlUrl="https://www.retailcustomerexperience.com/rss/" htmlUrl="https://www.retailcustomerexperience.com/" description="In-store retail technology, self-checkout and customer experience news." />
+    <outline type="rss" text="Fast Casual" title="Fast Casual" xmlUrl="https://www.fastcasual.com/rss/" htmlUrl="https://www.fastcasual.com/" description="Restaurant ordering, POS technology and fast-casual brand news." />
+  </body>
+</opml>

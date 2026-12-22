@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Payments Industry Feeds - Crypto &amp; Stablecoins</title>
+    <ownerName>Davesnode</ownerName>
+    <docs>https://github.com/Davesnode/payments-industry-feeds</docs>
+  </head>
+  <body>
+    <outline type="rss" text="The Block" title="The Block" xmlUrl="https://www.theblock.co/rss.xml" htmlUrl="https://www.theblock.co/" description="Crypto industry news, regulation, markets and digital asset infrastructure." />
+    <outline type="rss" text="Cointelegraph" title="Cointelegraph" xmlUrl="https://cointelegraph.com/rss" htmlUrl="https://cointelegraph.com/" description="Broad crypto and blockchain news with regulatory coverage." />
+    <outline type="rss" text="crypto.news" title="crypto.news" xmlUrl="https://crypto.news/feed/" htmlUrl="https://crypto.news/" description="High-volume crypto news on exchanges, stablecoins and policy." />
+    <outline type="rss" text="CryptoSlate" title="CryptoSlate" xmlUrl="https://cryptoslate.com/feed/" htmlUrl="https://cryptoslate.com/" description="Crypto news and analysis on markets, protocols and regulation." />
+  </body>
+</opml>
